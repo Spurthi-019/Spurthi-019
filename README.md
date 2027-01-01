@@ -23,7 +23,7 @@
 
 ## 🚀 About Me
 
-- 🎓 Final-year Data Science student, actively looking for **internship and full-time opportunities**
+- 🎓 Final-year CSE-Data Science student, actively looking for **internship and full-time opportunities**
 - 🔭 Currently building projects across **Data Science**, **Java backend development (Spring Boot)**, and applied ML
 - 🤝 Open to collaborating on **Open Source Java/Spring Boot projects**, **Data Science research**, and **Analytics solutions**
 - 🧠 Sharpening my skills in **Spring Boot, Spring AI, REST APIs**, and **Machine Learning system design**
